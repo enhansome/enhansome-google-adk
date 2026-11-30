@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T12:03:22Z",
-            "open_issues": 674,
+            "open_issues": 685,
             "owner": "google",
             "repo": "adk-python",
-            "stars": 22415,
+            "stars": 22443,
             "topics": [
               "agent",
               "agentic",
@@ -57,7 +57,7 @@
             "open_issues": 36,
             "owner": "google",
             "repo": "adk-recipes",
-            "stars": 10707,
+            "stars": 10717,
             "topics": [
               "adk",
               "agent-samples",
@@ -82,7 +82,7 @@
             "open_issues": 388,
             "owner": "google",
             "repo": "adk-docs",
-            "stars": 1546,
+            "stars": 1549,
             "topics": []
           },
           "first_seen": "2026-08-29T02:19:26.283Z"
@@ -236,7 +236,7 @@
                 "open_issues": 50,
                 "owner": "GoogleCloudPlatform",
                 "repo": "agent-starter-pack",
-                "stars": 6577,
+                "stars": 6582,
                 "topics": [
                   "agents",
                   "gcp",
@@ -608,10 +608,10 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-08-21T18:52:45Z",
-            "open_issues": 1371,
+            "open_issues": 1381,
             "owner": "e2b-dev",
             "repo": "awesome-ai-agents",
-            "stars": 31109,
+            "stars": 31120,
             "topics": [
               "agent",
               "ai",
@@ -643,7 +643,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2025-07-31T02:38:24Z",
-            "open_issues": 516,
+            "open_issues": 518,
             "owner": "Hannibal046",
             "repo": "Awesome-LLM",
             "stars": 27525,
@@ -656,7 +656,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:43:03.767Z",
+    "last_updated": "2026-11-30T01:29:12.679Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for Google's Agent Development Kit (ADK)",
