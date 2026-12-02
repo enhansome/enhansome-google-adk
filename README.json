@@ -15,11 +15,11 @@
             "id": 958830659,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T00:42:27Z",
-            "open_issues": 696,
+            "last_commit": "2026-12-02T15:04:04Z",
+            "open_issues": 707,
             "owner": "google",
             "repo": "adk-python",
-            "stars": 22462,
+            "stars": 22480,
             "topics": [
               "agent",
               "agentic",
@@ -53,11 +53,11 @@
             "id": 958830671,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T02:11:08Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-02T06:12:27Z",
+            "open_issues": 38,
             "owner": "google",
             "repo": "adk-recipes",
-            "stars": 10719,
+            "stars": 10724,
             "topics": [
               "adk",
               "agent-samples",
@@ -78,11 +78,11 @@
             "id": 958830661,
             "language": "Shell",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T19:38:29Z",
-            "open_issues": 386,
+            "last_commit": "2026-12-02T00:40:09Z",
+            "open_issues": 371,
             "owner": "google",
             "repo": "adk-docs",
-            "stars": 1547,
+            "stars": 1548,
             "topics": []
           },
           "first_seen": "2026-08-29T02:19:26.283Z"
@@ -108,10 +108,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-30T03:25:53Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "kweinmeister",
                 "repo": "agentic-trading",
-                "stars": 257,
+                "stars": 258,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:26.283Z"
@@ -236,7 +236,7 @@
                 "open_issues": 50,
                 "owner": "GoogleCloudPlatform",
                 "repo": "agent-starter-pack",
-                "stars": 6582,
+                "stars": 6584,
                 "topics": [
                   "agents",
                   "gcp",
@@ -571,7 +571,7 @@
                 "open_issues": 0,
                 "owner": "serkanyasr",
                 "repo": "mcp-agent-tool-adapter",
-                "stars": 6,
+                "stars": 7,
                 "topics": [
                   "agents",
                   "google-adk",
@@ -608,10 +608,10 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-08-21T18:52:45Z",
-            "open_issues": 1392,
+            "open_issues": 1398,
             "owner": "e2b-dev",
             "repo": "awesome-ai-agents",
-            "stars": 31143,
+            "stars": 31175,
             "topics": [
               "agent",
               "ai",
@@ -643,10 +643,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2025-07-31T02:38:24Z",
-            "open_issues": 516,
+            "open_issues": 461,
             "owner": "Hannibal046",
             "repo": "Awesome-LLM",
-            "stars": 27530,
+            "stars": 27533,
             "topics": []
           },
           "first_seen": "2026-08-29T02:19:26.283Z"
@@ -656,7 +656,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:59:59.847Z",
+    "last_updated": "2026-12-02T15:41:35.209Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources for Google's Agent Development Kit (ADK)",
